@@ -77,3 +77,5 @@
 - [Rationalizing Neural Predictions](http://www.anthology.aclweb.org/D/D16/D16-1011.pdf)
   - モデルが判断した過程を示す事ができる手法
   - ブラックボックス化された機械学習モデルの判断根拠の見える化を期待
+- [SDCV](https://arxiv.org/pdf/1612.06778.pdf)
+- [Statistical QA - Classifier vs. Re-ranker](https://pdfs.semanticscholar.org/c255/83d3623be2babfd7c3bfbb056573141c7071.pdf)
