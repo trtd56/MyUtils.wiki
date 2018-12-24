@@ -41,6 +41,7 @@
   - docker
   - [xonsh](https://qiita.com/raragiko/items/8478a4253f4af3d2edfb)
   - SQL, BigQuery
+  - [matplotlibチートシート](https://qiita.com/skotaro/items/08dc0b8c5704c94eafb9)
 
 ## 論文
 
