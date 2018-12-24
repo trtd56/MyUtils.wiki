@@ -39,7 +39,7 @@
   - [pytext](https://github.com/facebookresearch/pytext)
 - 開発環境
   - docker
-  - xonsh
+  - [xonsh](https://qiita.com/raragiko/items/8478a4253f4af3d2edfb)
   - SQL, BigQuery
 
 ## 論文
