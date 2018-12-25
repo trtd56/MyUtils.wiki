@@ -39,9 +39,11 @@
   - [pytext](https://github.com/facebookresearch/pytext)
 - 開発環境
   - docker
-  - [xonsh](https://qiita.com/raragiko/items/8478a4253f4af3d2edfb)
   - SQL, BigQuery
+- python
+  - [xonsh](https://qiita.com/raragiko/items/8478a4253f4af3d2edfb)
   - [matplotlibチートシート](https://qiita.com/skotaro/items/08dc0b8c5704c94eafb9)
+  - [dask(並列処理)](http://cocodrips.hateblo.jp/entry/2018/12/18/201752)
 
 ## 論文
 
