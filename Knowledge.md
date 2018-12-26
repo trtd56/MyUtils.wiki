@@ -35,7 +35,7 @@
 ## ツール
 - [Kubeflow Pipeline](https://github.com/kubeflow/pipelines/wiki)
 - NLPモデル構築用ライブラリ
-  - [allennlp](https://githubja.com/allenai/allennlp)([ELMo](https://hironsan.hatenablog.com/entry/named-entity-recognition-with-elmo)で試す？)
+  - [allennlp](https://githubja.com/allenai/allennlp)
   - [pytext](https://github.com/facebookresearch/pytext)
 - 開発環境
   - docker
