@@ -15,7 +15,6 @@
 ### 動画
 - [Youtube CS224N](https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6)
 - [Youtube 自然言語プロジェクトの勘所](https://www.youtube.com/watch?v=jpWqz85F_4Y&list=PLBmcuObd5An7oE73XacDNJ3ZxO82ogc6j&app=desktop)
-- [Youtube Kaggle芸人](https://www.youtube.com/watch?v=jm8IBBKNeA4&feature=youtu.be)
 - [How to Win a Data Science Competition: Learn from Top Kagglers](https://www.coursera.org/learn/competitive-data-science)
 - [BigQueryでKaggle入門](https://www.youtube.com/playlist?list=PLkBjLQIGEjJl0UNGLFBZ309WmLuY9sq77)
 
