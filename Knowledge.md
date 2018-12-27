@@ -11,6 +11,7 @@
 - [Andrew先生インタビューのまとめ](https://t.co/vYFKG7t2Bm)
 - [Frontiers in Natural Language Processing Expert Responses](https://docs.google.com/document/d/18NoNdArdzDLJFQGBMVMsQ-iLOowP1XXDaSVRmYN0IyM/edit)
   - 現在のNLPにおける課題のまとめ
+- [What Kagglers are using for Text Classification](https://mlwhiz.com/blog/2018/12/17/text_classification/)
 
 ### 動画
 - [Youtube CS224N](https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6)
