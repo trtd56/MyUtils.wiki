@@ -14,7 +14,6 @@
 - [What Kagglers are using for Text Classification](https://mlwhiz.com/blog/2018/12/17/text_classification/)
 
 ### 動画
-- [Youtube CS224N](https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6)
 - [Youtube 自然言語プロジェクトの勘所](https://www.youtube.com/watch?v=jpWqz85F_4Y&list=PLBmcuObd5An7oE73XacDNJ3ZxO82ogc6j&app=desktop)
 - [How to Win a Data Science Competition: Learn from Top Kagglers](https://www.coursera.org/learn/competitive-data-science)
 - [BigQueryでKaggle入門](https://www.youtube.com/playlist?list=PLkBjLQIGEjJl0UNGLFBZ309WmLuY9sq77)
@@ -30,6 +29,7 @@
 - [numpy 100本ノック](https://github.com/rougier/numpy-100)
 - [pandas 100本ノック](https://github.com/ajcr/100-pandas-puzzles)
 - [Kaggle Ensembling Guide](https://mlwave.com/kaggle-ensembling-guide/)
+- ニューラルネット(GAN/メモリネットワーク/WaveNet)
 
 ## ツール
 - [Kubeflow Pipeline](https://github.com/kubeflow/pipelines/wiki)
