@@ -52,3 +52,7 @@
 - [arXivTimes Indicator](https://arxivtimes.herokuapp.com/)
 - [OpenReview](https://openreview.net/)
 - [Paper Survey](http://shunk031.me/paper-survey/summary/)
+
+### 注目
+- [Analysis Methods in Neural Language Processing: A Survey](https://arxiv.org/abs/1812.08951)
+ - NLPモデルの評価方法のまとめ
