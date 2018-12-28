@@ -11,7 +11,10 @@
 - [Andrew先生インタビューのまとめ](https://t.co/vYFKG7t2Bm)
 - [Frontiers in Natural Language Processing Expert Responses](https://docs.google.com/document/d/18NoNdArdzDLJFQGBMVMsQ-iLOowP1XXDaSVRmYN0IyM/edit)
   - 現在のNLPにおける課題のまとめ
+
+### Kaggle
 - [What Kagglers are using for Text Classification](https://mlwhiz.com/blog/2018/12/17/text_classification/)
+- [Kaggle 特徴管理方法](http://www.currypurin.com/entry/2018/12/24/101647)
 
 ### 動画
 - [Youtube 自然言語プロジェクトの勘所](https://www.youtube.com/watch?v=jpWqz85F_4Y&list=PLBmcuObd5An7oE73XacDNJ3ZxO82ogc6j&app=desktop)
