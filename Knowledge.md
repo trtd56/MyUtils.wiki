@@ -11,6 +11,7 @@
 - [Andrew先生インタビューのまとめ](https://t.co/vYFKG7t2Bm)
 - [Frontiers in Natural Language Processing Expert Responses](https://docs.google.com/document/d/18NoNdArdzDLJFQGBMVMsQ-iLOowP1XXDaSVRmYN0IyM/edit)
   - 現在のNLPにおける課題のまとめ
+- [XGBoostExplainerが何をやっているか調べる](http://kato-kohaku-0.hatenablog.com/entry/2018/12/31/141633)
 
 ### Kaggle
 - [What Kagglers are using for Text Classification](https://mlwhiz.com/blog/2018/12/17/text_classification/)
