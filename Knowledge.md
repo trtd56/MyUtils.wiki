@@ -13,6 +13,7 @@
   - 現在のNLPにおける課題のまとめ
 - [XGBoostExplainerが何をやっているか調べる](http://kato-kohaku-0.hatenablog.com/entry/2018/12/31/141633)
 - [Pythonのパッケージ周りのベストプラクティス](https://www.m3tech.blog/entry/python-packaging)
+- [2018年のNLPの研究について](https://www.topbots.com/most-important-ai-nlp-research/?utm_campaign=meetedgar&utm_medium=social&utm_source=meetedgar.com)
 
 ### Kaggle
 - [What Kagglers are using for Text Classification](https://mlwhiz.com/blog/2018/12/17/text_classification/)
@@ -39,6 +40,7 @@
 - [Kaggle Ensembling Guide](https://mlwave.com/kaggle-ensembling-guide/)
 - ニューラルネット(GAN/メモリネットワーク/WaveNet)
 - [画像処理100本ノック](https://github.com/yoyoyo-yo/Gasyori100knock)
+- [BERT日本語モデル](https://yoheikikuta.github.io/bert-japanese/)
 
 ## ツール
 - [Kubeflow Pipeline](https://github.com/kubeflow/pipelines/wiki)
