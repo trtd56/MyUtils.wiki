@@ -15,17 +15,8 @@
 - [Pythonのパッケージ周りのベストプラクティス](https://www.m3tech.blog/entry/python-packaging)
 - [2018年のNLPの研究について](https://www.topbots.com/most-important-ai-nlp-research/?utm_campaign=meetedgar&utm_medium=social&utm_source=meetedgar.com)
 
-### Kaggle
-- [What Kagglers are using for Text Classification](https://mlwhiz.com/blog/2018/12/17/text_classification/)
-- [Kaggle 特徴管理方法](http://www.currypurin.com/entry/2018/12/24/101647)
-- [Kaggle フォルダ構成](https://upura.hatenablog.com/entry/2018/12/28/225234)
-- [Kaggleデータ前処理 5Days](https://www.kaggle.com/rtatman/data-cleaning-challenge-scale-and-normalize-data)
-- [上位2%に入るためのKaggleテクニック](https://towardsdatascience.com/my-secret-sauce-to-be-in-top-2-of-a-kaggle-competition-57cff0677d3c)
-
 ### 動画
 - [Youtube 自然言語プロジェクトの勘所](https://www.youtube.com/watch?v=jpWqz85F_4Y&list=PLBmcuObd5An7oE73XacDNJ3ZxO82ogc6j&app=desktop)
-- [How to Win a Data Science Competition: Learn from Top Kagglers](https://www.coursera.org/learn/competitive-data-science)
-- [BigQueryでKaggle入門](https://www.youtube.com/playlist?list=PLkBjLQIGEjJl0UNGLFBZ309WmLuY9sq77)
 
 ### 実装
 - [Graph Convolutionを自然言語処理に応用する](https://medium.com/programming-soda/graph-convolutionを自然言語処理に応用する-part1-b792d53c4c18)
