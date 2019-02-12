@@ -17,6 +17,7 @@
 
 ### 動画
 - [Youtube 自然言語プロジェクトの勘所](https://www.youtube.com/watch?v=jpWqz85F_4Y&list=PLBmcuObd5An7oE73XacDNJ3ZxO82ogc6j&app=desktop)
+- [Leading NLP Ninja](https://anchor.fm/lnlp-ninja)
 
 ### 実装
 - [Graph Convolutionを自然言語処理に応用する](https://medium.com/programming-soda/graph-convolutionを自然言語処理に応用する-part1-b792d53c4c18)
@@ -59,6 +60,7 @@
 - [OpenReview](https://openreview.net/)
 - [Paper Survey](http://shunk031.me/paper-survey/summary/)
 - [AI系のBest Paperまとめ](https://jeffhuang.com/best_paper_awards.html)
+- [arXivNotes](https://github.com/jojonki/arXivNotes/issues)
 
 ### 注目
 - [Software Engineering at Google](https://arxiv.org/ftp/arxiv/papers/1702/1702.01715.pdf)
